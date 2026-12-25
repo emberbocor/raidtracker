@@ -30,17 +30,17 @@ Glowing from other sources, such as a bell or a spectral arrow, is left alone: t
 
 | | NeoForge | Forge | Fabric |
 |---|---|---|---|
-| Minecraft | 26.3 | 26.3 | 26.3 |
-| Loader | NeoForge 26.3.0.0-beta or newer | Forge 66.0.0 or newer | Fabric Loader 0.19.3 or newer |
-| Other | | | Fabric API 0.160.5 or newer |
+| Minecraft | 26.4 or 26.4.1 | 26.4 or 26.4.1 | 26.4 or 26.4.1 |
+| Loader | NeoForge 26.4.0.0-beta or newer | Forge 67.0.0 (26.4), 68.0.0 (26.4.1) or newer | Fabric Loader 0.20.0 or newer |
+| Other | | | Fabric API 0.169.2 or newer |
 | Java | 25 | 25 | 25 |
-| Jar | `raidtracker-neoforge-26.3-<version>.jar` | `raidtracker-forge-26.3-<version>.jar` | `raidtracker-fabric-26.3-<version>.jar` |
+| Jar | `raidtracker-neoforge-26.4-26.4.1-<version>.jar` | `raidtracker-forge-26.4-26.4.1-<version>.jar` | `raidtracker-fabric-26.4-26.4.1-<version>.jar` |
 
-The first NeoForge builds for 26.3 are betas; a stable build (26.3.0.76 or newer) is recommended.
+The same jar works on 26.4 and 26.4.1. NeoForge only has beta builds for 26.4 and 26.4.1.
 
-Minecraft 26.3 needs Java 25, on the server and on the client.
+Minecraft 26.4 needs Java 25, on the server and on the client.
 
-On Minecraft 26.3, NeoForge and Forge are separate loaders that do not run each other's mods, so each has its own jar. Pick the jar that matches your server's loader.
+On Minecraft 26.4, NeoForge and Forge are separate loaders that do not run each other's mods, so each has its own jar. Pick the jar that matches your server's loader.
 
 The Fabric jar bundles [NightConfig](https://github.com/TheElectronWill/night-config) (core and toml, LGPL-3.0) to read the TOML config. NeoForge and Forge already ship it.
 
@@ -101,9 +101,9 @@ Mistakes do not crash the server. An invalid value (a number where text is expec
 
 The world opens normally. Raids in progress continue with the vanilla boss bar, and raiders that were glowing stop glowing within a few seconds. The wave size saved with each raid uses its own `raidtracker:` keys, which vanilla ignores and drops on the next save. The config file stays in `config/` until you delete it.
 
-## Upgrading a world from 26.2
+## Upgrading a world from 26.3
 
-Raids that are running when a 26.2 world is opened in 26.3 keep their wave size, so the glowing threshold stays the same.
+Raids that are running when a 26.3 world is opened in 26.4 keep their wave size, so the glowing threshold stays the same.
 
 ## Compatibility
 
